@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="noiSNESs.SoundLib.Tests/noiSNESs.SoundLib.Tests.csproj" />
+  <Project Path="noiSNESs.SoundLib/noiSNESs.SoundLib.csproj" />
+</Solution>
